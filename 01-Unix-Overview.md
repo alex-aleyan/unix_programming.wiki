@@ -13,7 +13,7 @@ Welcome to the unix_programming wiki!
     - reading a file. 
     - allocating a region of memory.
     - getting the current time of day.
-- Operating Systems (OS) - the software (**kernel**) that:
+- Operating Systems (OS) - the software (**KERNEL**) that:
     - controls the **hardware resources** of the computer.
     - provides an **environment** under which programs can run.
 - The programmer interfaces to the **KERNEL** either:
@@ -33,7 +33,7 @@ Welcome to the unix_programming wiki!
 - ISO C standard.
 ### I/O:
 - **File Descriptor** (Handle):
-    - small non-negative integers that the **kernel** uses to identify the files accessed by a process. 
+    - small non-negative integers that the **KERNEL** uses to identify the files accessed by a process. 
     - Whenever **KERNEL** opens an existing file or creates a new file, the **KERNEL** returns a **File Descriptor**. 
     - The **File Descriptor** is used as a handle when we want to read or write the file (remember everything is a file on Linux OS).
     - shells open three descriptors whenever a new program is run:
@@ -43,3 +43,8 @@ Welcome to the unix_programming wiki!
     - Unbuffered IO - provided via ```open()```, ```read()```, ```write()```, ```lseek()```, and ```close()```. 
 - Standard IO
     - Using standard I/O relieves us from having to choose optimal buffer sizes such as the ```BUFFSIZE``` constant in [ex01](https://github.com/alex-aleyan/unix_programming/blob/main/00_unix_overview/ex02_cp_stdio/main.c)
+### Programs and Processes:
+- **Program** - an executable file residing on a disk in a directory.
+- When a **Program** is executed by the user from shell:
+    - program is read into memory
+    - program in memory is executed by the **KERNEL** as a result of 1 of 7 exec functions (see Section 8.10)
