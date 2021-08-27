@@ -44,7 +44,10 @@ Welcome to the unix_programming wiki!
 - Standard IO
     - Using standard I/O relieves us from having to choose optimal buffer sizes such as the ```BUFFSIZE``` constant in [ex01](https://github.com/alex-aleyan/unix_programming/blob/main/00_unix_overview/ex02_cp_stdio/main.c)
 ### Programs and Processes:
-- **Program** - an executable file residing on a disk in a directory.
+- a **Program** - an executable file residing on a disk in a directory.
 - When a **Program** is executed by the user from shell:
     - program is read into memory
     - program in memory is executed by the **KERNEL** as a result of 1 of 7 exec functions (see Section 8.10)
+- a **Process/Task** is a running instance of a program.
+    - **Process ID** - every process has a unique numeric identifier called the **Process ID**.
+    - **Process ID** is always a non-negative integer (>0).
