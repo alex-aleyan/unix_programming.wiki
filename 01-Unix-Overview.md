@@ -50,4 +50,4 @@ Welcome to the unix_programming wiki!
     - program in memory is executed by the **KERNEL** as a result of 1 of 7 exec functions (see Section 8.10)
 - a **Process/Task** is a running instance of a program.
     - **Process ID** - every process has a unique numeric identifier called the **Process ID**.
-    - **Process ID** is always a non-negative integer (>0).
+    - **Process ID** > 0 (always a non-negative integer).
