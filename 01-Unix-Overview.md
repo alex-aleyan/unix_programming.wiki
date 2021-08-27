@@ -41,3 +41,5 @@ Welcome to the unix_programming wiki!
         - **stdout** (1).
         - **stderr** (2).
     - Unbuffered IO - provided via ```open()```, ```read()```, ```write()```, ```lseek()```, and ```close()```. 
+- Standard IO
+    - Using standard I/O relieves us from having to choose optimal buffer sizes such as the ```BUFFSIZE``` constant in [ex01]()
