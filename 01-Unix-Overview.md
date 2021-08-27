@@ -52,3 +52,9 @@ Welcome to the unix_programming wiki!
     - **Process ID** - every process has a unique numeric identifier called the **Process ID**.
     - **Process ID** > 0 (always a non-negative integer).
     - When coding, use ```long``` to store **Process ID** to promote portability (although most process IDs will fit in an ```int```).
+- Process Control:
+    - three primary functions for process control: 
+        - ```fork``` 
+        - ```exec```
+            - the ```exec``` function has seven variants, but we often refer to them collectively as simply the exec function.
+        - ```waitpid``` 
