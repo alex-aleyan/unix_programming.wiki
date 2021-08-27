@@ -59,4 +59,4 @@ Welcome to the unix_programming wiki!
             - the ```exec``` function has seven variants, but we often refer to them collectively as simply the exec function.
         - ```waitpid``` 
 
-RESUME FROM PAGE 12 (46/1034)
+RESUME FROM PAGE 12 (46/1034) BY ADDING MORE COMMENTS TO EX04 MAIN.C FILE
