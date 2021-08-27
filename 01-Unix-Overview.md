@@ -51,3 +51,4 @@ Welcome to the unix_programming wiki!
 - a **Process/Task** is a running instance of a program.
     - **Process ID** - every process has a unique numeric identifier called the **Process ID**.
     - **Process ID** > 0 (always a non-negative integer).
+    - When coding, use ```long``` to store **Process ID** to promote portability (although most process IDs will fit in an ```int```).
