@@ -40,3 +40,4 @@ Welcome to the unix_programming wiki!
         - **stdin** (0). 
         - **stdout** (1).
         - **stderr** (2).
+    - Unbuffered IO - provided via ```open()```, ```read()```, ```write()```, ```lseek()```, and ```close()```. 
