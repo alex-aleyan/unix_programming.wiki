@@ -37,6 +37,6 @@ Welcome to the unix_programming wiki!
     - Whenever **KERNEL** opens an existing file or creates a new file, the **KERNEL** returns a **File Descriptor**. 
     - The **File Descriptor** is used as a handle when we want to read or write the file (remember everything is a file on Linux OS).
     - shells open three descriptors whenever a new program is run:
-        - standard input. 
-        - standard output.
-        - standard error.
+        - standard input (0). 
+        - standard output (1).
+        - standard error (2).
