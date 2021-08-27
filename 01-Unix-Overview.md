@@ -14,7 +14,7 @@ Welcome to the unix_programming wiki!
     - getting the current time of day.
 - Operating Systems (OS) - the software (**kernel**) that:
     - controls the **hardware resources** of the computer.
-    - provides an environment under which programs can run.
+    - provides an **environment** under which programs can run.
 - The programmer interfaces to the **KERNEL** either:
     - directly via **System Calls**.
     - indirectly via **Library Routines/Functions** which are wrappers to **System Calls**.
