@@ -1,6 +1,7 @@
 Welcome to the unix_programming wiki!
 
-### Unix Overview
+## Unix Overview
+### Intro
 - Directories of Interest:
     - ```/usr/include/dirent.h```
         - ```bits/dirent.h```
@@ -30,3 +31,7 @@ Welcome to the unix_programming wiki!
     - Korn Shell /bin/ksh
     - TENEX C Shell /bin/tcsh
 - ISO C standard.
+### I/O:
+- File descriptors (handle):
+    - small non-negative integers that the **kernel** uses to identify the files accessed by a process. 
+    - Whenever **KERNEL** opens an existing file or creates a new file, the **KERNEL** returns a **File Descriptor** that we use when we want to read or write the file (remember everything (files, dirs, devices, etc.) is a file on Linux OS).
