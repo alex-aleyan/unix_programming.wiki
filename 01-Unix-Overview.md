@@ -1,6 +1,10 @@
 Welcome to the unix_programming wiki!
 
 ### Unix Overview
+- Directories of Interest:
+    - ```/usr/include/dirent.h```
+        - ```bits/dirent.h```
+            - ```/usr/include/x86_64-linux-gnu/bits```
 - Operating Systems (OS) provide **services** for programs.
 - Services include:
     - executing a new program.
@@ -19,3 +23,10 @@ Welcome to the unix_programming wiki!
     - **Shell** & **Library Routines**
     - **System Calls**
     - **KERNEL**
+- Popular Shells:
+    - Bourne Shell /bin/sh
+    - Bourne-again shell /bin/bash
+    - C Shell /bin/csh
+    - Korn Shell /bin/ksh
+    - TENEX C Shell /bin/tcsh
+- ISO C standard.
