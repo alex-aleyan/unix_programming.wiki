@@ -100,3 +100,11 @@ Welcome to the unix_programming wiki!
     - ```char *strerror(int errnum);``` - maps errnum, which is typically the errno value, into an error message string and returns a pointer to the string.
     - ```void perror(const char *msg);``` - produces an error message on the standard error, based on the current value of errno, and returns.
 - Example: [../ex05_errno](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex05_errno)
+- Error Recovery:
+    - The errors defined in <errno.h> can be divided into two categories: 
+        - **fatal**
+            - has no recovery action
+            - print an error message on the user ’s screen, log the error, and exit.
+        - **nonfatal** - are temporary, such as a resource shortage, and might not occur when there is less activity on the system.
+            - Resource-related nonfatal errors include **EAGAIN**, **ENFILE**, **ENOBUFS**, **ENOLCK**, and **EINTR** (non-fatal when it interrupts a slow system call).
+            - recovery action for a resource-related nonfatal error is to delay and retry later (exponential backoff algorithm may be used).
