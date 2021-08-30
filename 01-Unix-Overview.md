@@ -72,8 +72,16 @@ Welcome to the unix_programming wiki!
 - **Thread ID**s are used to refer to specific threads as we manipulate the threads within a **process**.
 ### Error Handling:
 - When an **error** occurs, a **negative value is returned**, and the integer **errno** is set to a value that tells why.
-- 
-- 
-- 
+- error from open has about 15 possible errno values, such as 
+    - file doesn’t exist, 
+    - permission problem, and so on.
+- **function**s that return a **pointer** to an object return a **null pointer** to indicate an **error**.
+- **<errno.h>** defines the symbol **errno** and **constants** for each value that **errno** can assume. See:
+    - ```/usr/include/errno.h```
+        - ```/usr/include/bits/errno.h```
+        - ```/usr/include/bits/features.h```
+            - ```/usr/include/stdc-predef.h```
+            - ```/usr/include/gnu/stubs```
+            - ```/usr/include/sys/cdefs.h```
 - 
 - 
