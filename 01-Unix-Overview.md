@@ -70,3 +70,10 @@ Welcome to the unix_programming wiki!
 - **Thread ID**s are local to a process. 
 - **Thread ID** from one **process** has no meaning in another **process**.
 - **Thread ID**s are used to refer to specific threads as we manipulate the threads within a **process**.
+### Error Handling:
+- When an **error** occurs, a **negative value is returned**, and the integer **errno** is set to a value that tells why.
+- 
+- 
+- 
+- 
+- 
