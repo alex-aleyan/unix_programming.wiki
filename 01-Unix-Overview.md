@@ -58,5 +58,15 @@ Welcome to the unix_programming wiki!
         - ```exec```
             - the ```exec``` function has seven variants, but we often refer to them collectively as simply the exec function.
         - ```waitpid``` 
-
-RESUME FROM PAGE 12 (46/1034) BY ADDING MORE COMMENTS TO EX04 MAIN.C FILE
+### Threads:
+- All threads within a process share the same 
+    - **address space**, 
+    - **file descriptors**, 
+    - **stacks**,
+    - **process-related attributes**.
+- Each thread executes on its own **stack**, although any thread can access the **stack**s of other **thread**s in the same **process**.
+- **Thread**s need to synchronize access to **shared data** among themselves to avoid inconsistencies.
+- Like **processes**, **thread**s are identified by **ID**s. 
+- **Thread ID**s are local to a process. 
+- **Thread ID** from one **process** has no meaning in another **process**.
+- **Thread ID**s are used to refer to specific threads as we manipulate the threads within a **process**.
