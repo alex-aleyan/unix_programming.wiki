@@ -76,12 +76,21 @@ Welcome to the unix_programming wiki!
     - file doesn’t exist, 
     - permission problem, and so on.
 - **function**s that return a **pointer** to an object return a **null pointer** to indicate an **error**.
-- **<errno.h>** defines the symbol **errno** and **constants** for each value that **errno** can assume (these constants begins with the character E in ```/usr/include/bits/errno.h```). See:
+- **<errno.h>** defines the symbol **errno** and **constants** for each value that **errno** can assume ().
+    - errno constants begins with the character **E** in ```/usr/include/bits/errno.h```
+    - the first page of Section 2 of the UNIX system manuals, named intro(2), usually lists all these error constants. For
     - ```/usr/include/errno.h```
         - ```/usr/include/bits/errno.h```
         - ```/usr/include/bits/features.h```
             - ```/usr/include/stdc-predef.h```
             - ```/usr/include/gnu/stubs```
             - ```/usr/include/sys/cdefs.h```
-- 
-- 
+- ```extern int errno;``` - POSIX and ISO C define **errno** as a symbol expanding into a modifiable **lvalue** of type **integer** which can be:
+    - an **integer** that contains the **error number**.
+    - a **function** that returns a **pointer to the error number**.
+- Each thread needs its own local copy of **errno** to prevent one **thread** from interfering with another. Linux supports multithreaded access to errno by defining it as
+    ```
+    extern int *_ _errno_location(void);
+    #define errno (*_ _errno_location())
+    ```
+- a
