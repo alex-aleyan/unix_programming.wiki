@@ -93,4 +93,7 @@ Welcome to the unix_programming wiki!
     extern int *_ _errno_location(void);
     #define errno (*_ _errno_location())
     ```
-- a
+- Two golden rules to errno:
+    1. value of **errno** is never set to **0** by any of the functions, and none of the constants defined in **<errno.h>** has a value of **0**.
+    1. examine errno value only when the return value from a function indicates that an error occurred due to rule 1 above.
+- 
