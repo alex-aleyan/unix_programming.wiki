@@ -96,4 +96,7 @@ Welcome to the unix_programming wiki!
 - Two golden rules to errno:
     1. value of **errno** is never set to **0** by any of the functions, and none of the constants defined in **<errno.h>** has a value of **0**.
     1. examine errno value only when the return value from a function indicates that an error occurred due to rule 1 above.
-- 
+- The two functions used to print the error messages:
+    - ```char *strerror(int errnum);``` - maps errnum, which is typically the errno value, into an error message string and returns a pointer to the string.
+    - ```void perror(const char *msg);``` - produces an error message on the standard error, based on the current value of errno, and returns.
+- Example: [../ex05_errno](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex05_errno)
