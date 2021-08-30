@@ -108,3 +108,4 @@ Welcome to the unix_programming wiki!
         - **nonfatal** - are temporary, such as a resource shortage, and might not occur when there is less activity on the system.
             - Resource-related nonfatal errors include **EAGAIN**, **ENFILE**, **ENOBUFS**, **ENOLCK**, and **EINTR** (non-fatal when it interrupts a slow system call).
             - recovery action for a resource-related nonfatal error is to delay and retry later (exponential backoff algorithm may be used).
+- Resume on page 16 (50 of 1034) at 1.8 User Identification section.
