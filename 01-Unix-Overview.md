@@ -76,7 +76,7 @@ Welcome to the unix_programming wiki!
     - file doesn’t exist, 
     - permission problem, and so on.
 - **function**s that return a **pointer** to an object return a **null pointer** to indicate an **error**.
-- **<errno.h>** defines the symbol **errno** and **constants** for each value that **errno** can assume. See:
+- **<errno.h>** defines the symbol **errno** and **constants** for each value that **errno** can assume (these constants begins with the character E in ```/usr/include/bits/errno.h```). See:
     - ```/usr/include/errno.h```
         - ```/usr/include/bits/errno.h```
         - ```/usr/include/bits/features.h```
