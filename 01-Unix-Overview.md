@@ -3,6 +3,14 @@ Welcome to the unix_programming wiki!
 ## Unix Overview
 ### Examples:
 - See https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex00_ls_command
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex01_cp_iostreams
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex02_cp_stdio
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex03_ps
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex04_spawn_via_fork_n_exelp
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex05_errno
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex06_user_n_group_id
+    - https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex07_isr_sig
 ### Intro
 - Directories of Interest:
     - ```/usr/include/dirent.h```
