@@ -129,7 +129,15 @@ Welcome to the unix_programming wiki!
     - ```/etc/group`` provides the mapping between group names and group IDs.
     - The numeric **group ID** occupied only 2 bytes (16 bits).
 - User and Group IDs Example: [ex06: user and group id](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex06_user_n_group_id)
-- 
-- 
-- 
-- 
+### Signals:
+- Signals used to notify a process that some condition has occurred. 
+   - Example: if a process **divides by zero**, the signal whose name is **SIGFPE** (**Floating-Point Exception**) is sent to the **process**.
+- The 3 ways to handle the signal:
+    - Ignore the signal.
+    - Let the processor perform the default action (terminate the process).
+    - Catch the signal - provide the processor with a function to call in response to the signal.
+- Signal to the process can be generated: 
+    - CTLR+C
+    - CTRL+\
+    - by calling **kill()* function from one process to interrupt another process (must be the other of the second process).
+- Example of catching SIGINT: [ex07: ISR signals](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex07_isr_sig)
