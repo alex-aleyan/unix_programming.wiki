@@ -152,3 +152,17 @@ Welcome to the unix_programming wiki!
     - **System CPU Time** - the **CPU time** attributed to the **KERNEL** when it executes on behalf of the process.
 - Example: measuring the **Clock time**, **User CPU Time**, and **System CPU Time**: ```[user@host] time -p top```
 ### System Calls vs Library Functions:
+- **System calls** - function which provide an entry point directly into the **KERNEL**
+- **System Calls* are written in the C language (older OS used assembly).
+- **System Calls* are are used by the programs to request services from the **KERNEL**.
+- 
+- Each **System Call** has a function of the same name in the **standard C library**. 
+    - The **user process** calls this function, using the **standard C calling sequence**. 
+    - This function then invokes the appropriate **kernel service**, using whatever technique is required on the system. 
+    - For example, the function may put one or more of the C arguments into general registers and then execute some machine instruction that generates a software interrupt in the kernel.
+- **Section 2** of the **UNIX Programmer’s Manual** provides documentation for **System Call Interface**.
+- Section 3 of the UNIX Programmer's Manual defines the general-purpose library functions available to programmers. 
+    - These functions aren't entry points into the kernel, but may invoke one or more of the **KERNEL** system calls. 
+    - For example, 
+        - the ```printf()``` function may use the ```write()``` **system call** to output a string.
+        - the ```strcpy()``` (copy a string) and ```atoi()``` (ASCII to int) functions don’t involve the **KERNEL** at all.
