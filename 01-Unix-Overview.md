@@ -117,4 +117,19 @@ Welcome to the unix_programming wiki!
         - **nonfatal** - are temporary, such as a resource shortage, and might not occur when there is less activity on the system.
             - Resource-related nonfatal errors include **EAGAIN**, **ENFILE**, **ENOBUFS**, **ENOLCK**, and **EINTR** (non-fatal when it interrupts a slow system call).
             - recovery action for a resource-related nonfatal error is to delay and retry later (exponential backoff algorithm may be used).
-- Resume on page 16 (50 of 1034) at 1.8 User Identification section.
+### User ID:
+- The **user ID** is a **numeric value** used to identify the **user** to the **system**.
+    - ```/etc/passwd``` contains the **user ID**.
+    - ```/etc/passwd``` maintains the mapping between login names and user IDs.
+    - The numeric **user ID** occupied only 2 bytes (16 bits).
+    - The **user ID** is used by **KERNEL** to check for **permissions** to perform certain **operations**.
+    - Apple OS disables superuser by default (to enable sudo on IOS, see http://support.apple.com/kb/HT1528)
+- Group ID
+    - ```/etc/group``` - a group file that maps group names into numeric group IDs.
+    - ```/etc/group`` provides the mapping between group names and group IDs.
+    - The numeric **group ID** occupied only 2 bytes (16 bits).
+- User and Group IDs Example: [ex06: user and group id](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex06_user_n_group_id)
+- 
+- 
+- 
+- 
