@@ -141,3 +141,13 @@ Welcome to the unix_programming wiki!
     - **CTRL+\\**
     - by calling **kill()** function from one process to interrupt another process (must be the other of the second process).
 - Example of catching **SIGINT**: [ex07: ISR signals](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex07_isr_sig)
+### Time Values:
+- ```time_t``` (primitive system data type) holds the number of seconds since the Epoch (00:00:00 January 1, 1970, Coordinated Universal Time (UTC). (Older)
+- **Process time** (aka **CPU time**) - measures **clock ticks** allocated by **cpu** per **process**.
+    - The ```clock_t``` (primitive system data type) holds these time values.
+    - ```sysconf()``` can be used to determine the **clock ticks** per second (**cpu frequency**).
+- when measuring the execution time of a process, these 3 process parameters are measured:
+    - **Clock Time** (a.k.a **Wall Clock Time**) - the amount of time the process takes to run.
+    - **User CPU Time** - the CPU time attributed to user instructions.
+    - **System CPU Time** - the **CPU time** attributed to the **KERNEL** when it executes on behalf of the process.
+- Example: measuring the **Clock time**, **User CPU Time**, and **System CPU Time**: ```time -p top```
