@@ -151,3 +151,4 @@ Welcome to the unix_programming wiki!
     - **User CPU Time** - the CPU time attributed to user instructions.
     - **System CPU Time** - the **CPU time** attributed to the **KERNEL** when it executes on behalf of the process.
 - Example: measuring the **Clock time**, **User CPU Time**, and **System CPU Time**: ```[user@host] time -p top```
+### System Calls vs Library Functions:
