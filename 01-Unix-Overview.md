@@ -150,4 +150,4 @@ Welcome to the unix_programming wiki!
     - **Clock Time** (a.k.a **Wall Clock Time**) - the amount of time the process takes to run.
     - **User CPU Time** - the CPU time attributed to user instructions.
     - **System CPU Time** - the **CPU time** attributed to the **KERNEL** when it executes on behalf of the process.
-- Example: measuring the **Clock time**, **User CPU Time**, and **System CPU Time**: ```time -p top```
+- Example: measuring the **Clock time**, **User CPU Time**, and **System CPU Time**: ```[user@host] time -p top```
