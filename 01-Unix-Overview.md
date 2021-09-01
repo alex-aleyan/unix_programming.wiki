@@ -138,6 +138,6 @@ Welcome to the unix_programming wiki!
     - **Catch the signal** - provide the processor with a function to call in response to the signal.
 - Signal to the process can be generated: 
     - **CTLR+C**
-    - **CTRL+\**
+    - **CTRL+\\**
     - by calling **kill()** function from one process to interrupt another process (must be the other of the second process).
 - Example of catching **SIGINT**: [ex07: ISR signals](https://github.com/alex-aleyan/unix_programming/tree/main/00_unix_overview/ex07_isr_sig)
